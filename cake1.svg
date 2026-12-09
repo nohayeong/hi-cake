@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#FDE7EE"/>
+  <circle cx="50" cy="60" r="6" fill="#FF8FAB" opacity="0.5"/><circle cx="340" cy="80" r="9" fill="#FFD166" opacity="0.5"/><circle cx="60" cy="330" r="12" fill="#6EC6FF" opacity="0.5"/><circle cx="350" cy="300" r="6" fill="#8BD3A8" opacity="0.5"/><circle cx="300" cy="40" r="9" fill="#C9A7FF" opacity="0.5"/>
+  
+  <ellipse cx="200" cy="338" rx="165" ry="30" fill="#ffffff"/>
+  <ellipse cx="200" cy="338" rx="165" ry="30" fill="none" stroke="#e9dcd6" stroke-width="2"/>
+  <path d="M75 196 V296 A125 30 0 0 0 325 296 V196 Z" fill="#F9B8C8"/>
+  <path d="M75 236 V296 A125 30 0 0 0 325 296 V236 A125 30 0 0 1 75 236 Z" fill="#000" opacity="0.05"/>
+  <rect x="100" y="250" width="12" height="4" rx="2" fill="#FF8FAB" transform="rotate(0 106 252)"/><rect x="130" y="275" width="12" height="4" rx="2" fill="#FFD166" transform="rotate(47 136 277)"/><rect x="160" y="255" width="12" height="4" rx="2" fill="#6EC6FF" transform="rotate(94 166 257)"/><rect x="190" y="280" width="12" height="4" rx="2" fill="#8BD3A8" transform="rotate(141 196 282)"/><rect x="220" y="258" width="12" height="4" rx="2" fill="#C9A7FF" transform="rotate(8 226 260)"/><rect x="250" y="282" width="12" height="4" rx="2" fill="#FF8FAB" transform="rotate(55 256 284)"/><rect x="280" y="256" width="12" height="4" rx="2" fill="#FFD166" transform="rotate(102 286 258)"/><rect x="305" y="274" width="12" height="4" rx="2" fill="#6EC6FF" transform="rotate(149 311 276)"/><rect x="115" y="290" width="12" height="4" rx="2" fill="#8BD3A8" transform="rotate(16 121 292)"/><rect x="235" y="300" width="12" height="4" rx="2" fill="#C9A7FF" transform="rotate(63 241 302)"/><rect x="175" y="302" width="12" height="4" rx="2" fill="#FF8FAB" transform="rotate(110 181 304)"/><rect x="290" y="296" width="12" height="4" rx="2" fill="#FFD166" transform="rotate(157 296 298)"/>
+  <rect x="75" y="198.1" width="20" height="26" rx="10" fill="#FFF5F7"/><rect x="98" y="208.4" width="20" height="38" rx="10" fill="#FFF5F7"/><rect x="121" y="214.0" width="20" height="30" rx="10" fill="#FFF5F7"/><rect x="144" y="217.5" width="20" height="42" rx="10" fill="#FFF5F7"/><rect x="167" y="219.4" width="20" height="28" rx="10" fill="#FFF5F7"/><rect x="190" y="220.0" width="20" height="36" rx="10" fill="#FFF5F7"/><rect x="213" y="219.4" width="20" height="32" rx="10" fill="#FFF5F7"/><rect x="236" y="217.5" width="20" height="44" rx="10" fill="#FFF5F7"/><rect x="259" y="214.0" width="20" height="27" rx="10" fill="#FFF5F7"/><rect x="282" y="208.4" width="20" height="37" rx="10" fill="#FFF5F7"/><rect x="305" y="198.1" width="20" height="24" rx="10" fill="#FFF5F7"/>
+  <ellipse cx="200" cy="196" rx="125" ry="36" fill="#FFF5F7"/>
+  <ellipse cx="200" cy="193" rx="113" ry="28" fill="#ffffff" opacity="0.25"/>
+  <circle cx="82" cy="301.9" r="8" fill="#FFFFFF"/><circle cx="98" cy="309.3" r="8" fill="#FFFFFF"/><circle cx="114" cy="313.8" r="8" fill="#FFFFFF"/><circle cx="130" cy="316.9" r="8" fill="#FFFFFF"/><circle cx="146" cy="319.1" r="8" fill="#FFFFFF"/><circle cx="162" cy="320.6" r="8" fill="#FFFFFF"/><circle cx="178" cy="321.5" r="8" fill="#FFFFFF"/><circle cx="194" cy="322.0" r="8" fill="#FFFFFF"/><circle cx="210" cy="321.9" r="8" fill="#FFFFFF"/><circle cx="226" cy="321.3" r="8" fill="#FFFFFF"/><circle cx="242" cy="320.3" r="8" fill="#FFFFFF"/><circle cx="258" cy="318.6" r="8" fill="#FFFFFF"/><circle cx="274" cy="316.2" r="8" fill="#FFFFFF"/><circle cx="290" cy="312.8" r="8" fill="#FFFFFF"/><circle cx="306" cy="307.9" r="8" fill="#FFFFFF"/>
+  <rect x="145" y="128" width="10" height="46" rx="3" fill="#6EC6FF"/>
+    <rect x="145" y="138" width="10" height="5" fill="#fff" opacity="0.7"/><rect x="145" y="154" width="10" height="5" fill="#fff" opacity="0.7"/>
+    <path d="M150 104 C159 116 156 126 150 126 C144 126 141 116 150 104 Z" fill="#FFB347"/>
+    <path d="M150 112 C154 119 153 124 150 124 C147 124 146 119 150 112 Z" fill="#FFF1A8"/><rect x="195" y="128" width="10" height="46" rx="3" fill="#FFD166"/>
+    <rect x="195" y="138" width="10" height="5" fill="#fff" opacity="0.7"/><rect x="195" y="154" width="10" height="5" fill="#fff" opacity="0.7"/>
+    <path d="M200 104 C209 116 206 126 200 126 C194 126 191 116 200 104 Z" fill="#FFB347"/>
+    <path d="M200 112 C204 119 203 124 200 124 C197 124 196 119 200 112 Z" fill="#FFF1A8"/><rect x="245" y="128" width="10" height="46" rx="3" fill="#8BD3A8"/>
+    <rect x="245" y="138" width="10" height="5" fill="#fff" opacity="0.7"/><rect x="245" y="154" width="10" height="5" fill="#fff" opacity="0.7"/>
+    <path d="M250 104 C259 116 256 126 250 126 C244 126 241 116 250 104 Z" fill="#FFB347"/>
+    <path d="M250 112 C254 119 253 124 250 124 C247 124 246 119 250 112 Z" fill="#FFF1A8"/>
+  <text x="200" y="206" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="27" font-weight="800" fill="#D94B76" letter-spacing="1">생일 축하해</text>
+  
+</svg>
